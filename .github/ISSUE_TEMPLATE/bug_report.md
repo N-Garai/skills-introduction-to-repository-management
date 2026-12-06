@@ -10,6 +10,8 @@ assignees: ""
 
 What happened?
 
+Do not include passwords, private student information, or other sensitive data in a public issue.
+
 ## Steps to reproduce
 
 1.
