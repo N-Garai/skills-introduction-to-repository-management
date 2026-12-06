@@ -14,6 +14,8 @@ Describe the problem or opportunity this feature would address.
 
 What would you like to happen?
 
+Do not include private student information or other sensitive data in a public issue.
+
 ## Additional context
 
 Add any relevant details or examples.
