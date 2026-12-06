@@ -94,6 +94,9 @@ jobs:
     env:
       ISSUE_URL: ${{ needs.find_exercise.outputs.issue-url }}
 
+    outputs:
+      pr_url: ${{ steps.create-pr.outputs.url }}
+
     steps:
       - name: Checkout main
         uses: actions/checkout@v4
